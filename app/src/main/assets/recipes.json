@@ -1,0 +1,79 @@
+﻿[
+  {
+    "id": "classic-omelet",
+    "title": "Classic Omelet",
+    "servings": 2,
+    "steps": [
+      {
+        "index": 0,
+        "instruction": "Crack 4 eggs into a bowl, add a pinch of salt and pepper, and whisk until smooth."
+      },
+      {
+        "index": 1,
+        "instruction": "Heat a non-stick pan over medium heat and add 1 tablespoon of butter."
+      },
+      {
+        "index": 2,
+        "instruction": "Pour in the eggs and gently stir with a spatula until soft curds form."
+      },
+      {
+        "index": 3,
+        "instruction": "Let the omelet set for 30 seconds, then fold it in half and slide onto a plate.",
+        "estimatedDurationSec": 30
+      }
+    ]
+  },
+  {
+    "id": "garlic-pasta",
+    "title": "Garlic Olive Oil Pasta",
+    "servings": 2,
+    "steps": [
+      {
+        "index": 0,
+        "instruction": "Bring a pot of salted water to a boil and cook 8 ounces of spaghetti until al dente."
+      },
+      {
+        "index": 1,
+        "instruction": "While pasta cooks, slice 4 garlic cloves and warm 3 tablespoons olive oil in a pan over low heat."
+      },
+      {
+        "index": 2,
+        "instruction": "Add garlic to the oil and cook gently for 2 minutes until fragrant, not browned.",
+        "estimatedDurationSec": 120
+      },
+      {
+        "index": 3,
+        "instruction": "Drain pasta, reserve a splash of pasta water, and toss pasta into the garlic oil."
+      },
+      {
+        "index": 4,
+        "instruction": "Add parsley, chili flakes, and a little pasta water. Toss and serve."
+      }
+    ]
+  },
+  {
+    "id": "sauteed-onions",
+    "title": "Simple Sauteed Onions",
+    "servings": 4,
+    "steps": [
+      {
+        "index": 0,
+        "instruction": "Peel 2 onions and slice them into thin half-moons."
+      },
+      {
+        "index": 1,
+        "instruction": "Heat 2 tablespoons of oil in a skillet over medium heat."
+      },
+      {
+        "index": 2,
+        "instruction": "Add onions with a pinch of salt and cook, stirring occasionally, for 10 minutes.",
+        "estimatedDurationSec": 600
+      },
+      {
+        "index": 3,
+        "instruction": "Reduce heat to medium-low and continue cooking until golden brown."
+      }
+    ]
+  }
+]
+
