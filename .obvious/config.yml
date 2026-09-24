@@ -1,0 +1,8 @@
+# Sous — repo policy (auto-detected from GitHub settings, 2026-09-24)
+defaultBranch: master
+mergeMethod: squash
+squashMergeAllowed: true
+mergeCommitAllowed: true
+rebaseMergeAllowed: true
+deleteBranchOnMerge: false
+requireHumanMerge: true
